@@ -1,0 +1,90 @@
+/* From Uiverse.io by mrhyddenn */ 
+/* The switch - the box around the slider */
+.switch {
+ font-size: 17px;
+ position: relative;
+ display: inline-block;
+ width: 62px;
+ height: 35px;
+}
+
+/* Hide default HTML checkbox */
+.switch input {
+ opacity: 1;
+ width: 0;
+ height: 0;
+}
+
+/* The slider */
+.slider {
+ position: absolute;
+ cursor: pointer;
+ top: 0;
+ left: 0;
+ right: 0;
+ bottom: 0px;
+ background: #fff;
+ 
+ transition: .4s;
+ border-radius: 30px;
+ border: 1px solid #ccc;
+}
+
+
+.slider > .sun{
+    width: 50%;
+border-radius: 50%;
+position: absolute;
+top: 0;
+left: 0;
+transition: all .4s;
+}
+
+
+.slider > .moon{
+    width: 50%;
+border-radius: 50%;
+position: absolute;
+top: 0;
+left: 0;
+transition: .4s;
+}
+
+.slider:before {
+ position: absolute;
+ content: "";
+ height: 1.9em;
+ width: 1.9em;
+ border-radius: 16px;
+ left: 1.2px;
+ top: 0;
+ bottom: 0;
+ background-color: white;
+ box-shadow: 0 2px 5px #999999;
+ transition: .4s;
+}
+
+input:checked + .slider {
+ background-color: #f8fbf8;
+ border: 1px solid transparent;
+}
+
+input:checked + .slider:before {
+ transform: translateX(1.5em);
+}
+
+input:checked + .slider > img {
+ transform: translateX(1.5em);
+}
+
+input:checked + .slider>.sun {
+    opacity: 0;
+}
+
+input:checked + .slider > .moon {
+    opacity: 1;
+}
+
+input+ .slider>.moon {
+    opacity: 0;
+}
